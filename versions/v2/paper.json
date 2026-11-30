@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 97848,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "746b593e33f2d308e6ac9fc647be30291b5a4aa14911ad712064e2135c4ece66",
+      "sha256": "746b593e33f2d308e6ac9fc647be30291b5a4aa14911ad712064e2135c4ece66"
+    },
+    "source": {
+      "bytes": 14543,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "0b45c4aafa641ba396b9d605dd8bd8d08347c16afea6584454b04e7d33489848",
+      "sha256": "0b45c4aafa641ba396b9d605dd8bd8d08347c16afea6584454b04e7d33489848"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We establish limits to Bhatia–Jain–Lim's (2018) weak log-majorization comparison by answering the open question of Hwang and Kim, arXiv:2407.07438v1, §6, p. 17, final display, negatively: the log-Euclidean mean need not precede the Wasserstein barycenter in near order. An equal-weight 2×2 example fails near order despite strict entrywise eigenvalue comparison. A second 2×2 example, with weights (3/4, 1/4), also rules out the entrywise strengthening suggested immediately before that display. Exact rational inequalities certify both examples. We prove a two-dimensional trace criterion, the commuting case with its equality condition, and counterexamples in every larger dimension and input count.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "6974dba01daa1a25cc74b87a86c191e95fe2c681",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 97848,
+      "sha256": "746b593e33f2d308e6ac9fc647be30291b5a4aa14911ad712064e2135c4ece66",
+      "url": "/api/v1/collected-papers/hwang-kim-2024-near-order-log-euclidean-wasserstein/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-30T15:46:27.139467070Z",
+    "record": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+    "repository_name": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+    "source": {
+      "bytes": 14543,
+      "sha256": "0b45c4aafa641ba396b9d605dd8bd8d08347c16afea6584454b04e7d33489848",
+      "url": "/api/v1/collected-papers/hwang-kim-2024-near-order-log-euclidean-wasserstein/files/source?version=2"
+    },
+    "title": "Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-30T15:46:27.139467070Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "hwang-kim-2024-near-order-log-euclidean-wasserstein"
+  }
+}

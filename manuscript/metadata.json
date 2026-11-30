@@ -1,0 +1,15 @@
+{
+  "id": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+  "revision": 2,
+  "problem_ids": ["hwang-kim-2024-near-order-log-euclidean-wasserstein"],
+  "topic": "Hwang and Kim, arXiv:2407.07438v1, section 6, page 17, final unnumbered open question and preceding entrywise companion",
+  "title": "Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)",
+  "creators": [
+    {"name": "Ma, Haobo", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Zhang, Wenlin", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We establish limits to Bhatia–Jain–Lim's (2018) weak log-majorization comparison by answering the open question of Hwang and Kim, arXiv:2407.07438v1, §6, p. 17, final display, negatively: the log-Euclidean mean need not precede the Wasserstein barycenter in near order. An equal-weight 2×2 example fails near order despite strict entrywise eigenvalue comparison. A second 2×2 example, with weights (3/4, 1/4), also rules out the entrywise strengthening suggested immediately before that display. Exact rational inequalities certify both examples. We prove a two-dimensional trace criterion, the commuting case with its equality condition, and counterexamples in every larger dimension and input count.",
+  "summary": "Two exact 2×2 examples rule out near-order and entrywise strengthenings of the Bhatia–Jain–Lim comparison, including the unposed entrywise Q_(1/2) strengthening; trace criterion, commuting equality and dimension/input extensions are proved.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean"
+}

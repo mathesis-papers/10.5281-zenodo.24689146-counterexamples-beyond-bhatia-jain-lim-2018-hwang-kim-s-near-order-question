@@ -1,0 +1,214 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "6974dba01daa1a25cc74b87a86c191e95fe2c681",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean"
+      },
+      "lineage": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:s1",
+      "macros": {
+        "\\Id": "I",
+        "\\LE": "\\operatorname{LE}",
+        "\\Om": "\\Omega",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+      "scope": "in_scope",
+      "statement": "For the matrices in \\eqref{eq:data} and weights $(1/2,1/2)$,\n$L=\\LE(\\omega;A,B)$ and $W=\\Om(\\omega;A,B)$ satisfy $L\\not\\preceq W$.\nBoth ordered eigenvalues of $L$ are strictly smaller than the corresponding\nordered eigenvalues of $W$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hwang-kim-2024-near-order-log-euclidean-wasserstein"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "6974dba01daa1a25cc74b87a86c191e95fe2c681",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean"
+      },
+      "lineage": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:s2",
+      "macros": {
+        "\\Id": "I",
+        "\\LE": "\\operatorname{LE}",
+        "\\Om": "\\Omega",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+      "scope": "in_scope",
+      "statement": "Suppose $W,A_j,T_j>0$, $T_jWT_j=A_j$, and $\\sum_jw_jT_j=\\Id$.\nThen $W$ is the unique minimizer defining $\\Om(\\omega;\\boldsymbol A)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hwang-kim-2024-near-order-log-euclidean-wasserstein"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "6974dba01daa1a25cc74b87a86c191e95fe2c681",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean"
+      },
+      "lineage": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:s3",
+      "macros": {
+        "\\Id": "I",
+        "\\LE": "\\operatorname{LE}",
+        "\\Om": "\\Omega",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+      "scope": "in_scope",
+      "statement": "For weights $(3/4,1/4)$ and\n\\[\n A_*=\\begin{pmatrix}256&0\\\\0&1\\end{pmatrix},\\qquad\n B_*=\\frac14\\begin{pmatrix}13&3\\sqrt3\\\\3\\sqrt3&7\\end{pmatrix},\n\\]\nput $L_*=\\LE(\\omega;A_*,B_*)$ and $W_*=\\Om(\\omega;A_*,B_*)$.\nThen $\\lambda_2(W_*)<107/100<\\lambda_2(L_*)$.\nConsequently $L_*\\not\\leq_\\lambda W_*$ and $L_*\\not\\preceq W_*$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hwang-kim-2024-near-order-log-euclidean-wasserstein"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6974dba01daa1a25cc74b87a86c191e95fe2c681",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean"
+      },
+      "lineage": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:s4",
+      "macros": {
+        "\\Id": "I",
+        "\\LE": "\\operatorname{LE}",
+        "\\Om": "\\Omega",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+      "scope": "in_scope",
+      "statement": "For commuting positive definite inputs, $\\LE\\leq\\Om$ in Loewner order\nand in near order; equality holds precisely when all inputs coincide.\nCounterexamples exist for every matrix size $m\\geq2$ and every number of\ninputs $n\\geq2$, with positive weights, both for near order and for\nentrywise comparison.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hwang-kim-2024-near-order-log-euclidean-wasserstein"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6974dba01daa1a25cc74b87a86c191e95fe2c681",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean"
+      },
+      "lineage": "collected:hwang-kim-2024-near-order-log-euclidean-wasserstein:s5",
+      "macros": {
+        "\\Id": "I",
+        "\\LE": "\\operatorname{LE}",
+        "\\Om": "\\Omega",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+      "scope": "in_scope",
+      "statement": "Strict entrywise spectral domination does not imply near order, and\nweak log-majorization does not imply entrywise domination.\nFor the inputs of Theorem~\\ref{thm:entrywise}, the quasi-arithmetic mean\nof order $1/2$ is also not entrywise dominated by the Wasserstein mean.\nFor commuting $X,Y$, near order is equivalent to coordinatewise Loewner\norder in a common eigenbasis; sorted spectra alone are insufficient.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hwang-kim-2024-near-order-log-euclidean-wasserstein"
+    }
+  ]
+}

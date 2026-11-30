@@ -1,0 +1,55 @@
+{
+  "arithmetic": "Exact rational arithmetic and polynomial reduction by u^4=2, g^2=15, z^2=265",
+  "checks": [
+    "u reciprocal",
+    "z reciprocal",
+    "rotation orthogonality",
+    "B eigenvalues 1/4 and 1",
+    "logarithm signature squares to I",
+    "rotation determinant equals one",
+    "half-logarithm coefficient equals signature/4",
+    "K A K = B",
+    "det A = 4",
+    "det B = 1/4",
+    "det K = 1/4",
+    "tr K = 20/z",
+    "L exponential formula",
+    "det L = 1",
+    "det W = d squared",
+    "tr W formula",
+    "tr L formula",
+    "tr L W formula",
+    "positive fourth-root interval",
+    "positive square-root interval",
+    "strict trace obstruction greater than 3/2500",
+    "determinant of C greater than 1",
+    "largest eigenvalue of W greater than u",
+    "smallest eigenvalue of W greater than 1/u",
+    "second transport determinant equals 1/8",
+    "second transport K_star A_star K_star = B_star",
+    "second logarithm projection Q squared equals Q",
+    "second logarithm eigenvalue discriminant equals 157/4",
+    "second Wasserstein trace coefficients",
+    "second Wasserstein determinant-root coefficients",
+    "second positive square-root interval",
+    "second Wasserstein characteristic polynomial negative at 107/100",
+    "second logarithmic minimum exponent greater than 1/10",
+    "107/100 smaller than positive tenth root of 2"
+  ],
+  "check_count": 34,
+  "trace_obstruction_interval": {
+    "lower": "602559269/500000000000",
+    "upper": "1205118539/1000000000000"
+  },
+  "entrywise_counterexample": {
+    "threshold": "107/100",
+    "wasserstein_characteristic_upper": "-5584392641007/5902253320000",
+    "comparison": "lambda_min(W_star) < 107/100 < 2^(1/10) < lambda_min(L_star)"
+  },
+  "coverage": {
+    "finite_checks": "Both witnesses: matrix identities, radical bounds, trace obstruction, eigenvalue and characteristic-polynomial inequalities",
+    "written_proofs": "Barycenter identification, exact trace criterion, both spectral comparisons, commuting equality and dimension/input extensions",
+    "lean_declaration": "D5.S3.Quantum.Matrix.HwangKimNearOrderRefutation.result states the negation of the universal near-order inequality"
+  },
+  "status": "pass"
+}

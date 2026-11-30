@@ -1,0 +1,386 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[colorlinks=true,allcolors=blue,breaklinks=true]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\LE}{\operatorname{LE}}
+\newcommand{\Om}{\Omega}
+\newcommand{\Id}{I}
+\title{Counterexamples beyond Bhatia--Jain--Lim (2018)\\
+\large Hwang--Kim's near-order question and its entrywise companion\\
+\large arXiv:2407.07438v1, \S6, p.~17, final display}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{9 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We establish limits to Bhatia--Jain--Lim's (2018) weak log-majorization
+comparison by answering the ``open question'' of Hwang and Kim,
+arXiv:2407.07438v1, \S6, p.~17, final display, negatively: the
+log-Euclidean mean need not precede the Wasserstein barycenter in near order.
+An equal-weight $2\times2$ example fails near order despite strict
+entrywise eigenvalue comparison. A second $2\times2$ example, with weights
+$(3/4,1/4)$, also rules out the entrywise strengthening suggested immediately
+before that display. Exact rational inequalities certify both examples.
+We prove a two-dimensional trace criterion, the commuting case with its
+equality condition, and counterexamples in every larger dimension and
+input count.
+\end{abstract}
+\noindent\small License: Creative Commons Attribution 4.0 International
+(CC BY 4.0).\normalsize
+
+\section{The question and the example}
+For positive definite Hermitian matrices define
+\[
+ X\#Y=X^{1/2}(X^{-1/2}YX^{-1/2})^{1/2}X^{1/2},
+ \qquad X\preceq Y\ \Longleftrightarrow\ X^{-1}\#Y\geq\Id.
+\]
+The inequalities without $\preceq$ denote the Loewner order.
+For positive weights $\omega=(w_j)$ summing to one, put
+\[
+ \LE(\omega;\boldsymbol A)=\exp\Bigl(\sum_jw_j\log A_j\Bigr),\quad
+ \Om(\omega;\boldsymbol A)=\mathop{\rm argmin}_{X>0}
+          \sum_jw_jd_W(X,A_j)^2,
+\]
+where $d_W(X,A)^2=\tr X+\tr A-2\tr(X^{1/2}AX^{1/2})^{1/2}$.
+Hwang and Kim~\cite{HK}, p.~17, \S6, introduce the final unnumbered display
+as an ``open question'':
+\begin{equation}\label{eq:question}
+ \LE(\omega;\boldsymbol A)\preceq\Om(\omega;\boldsymbol A).
+\end{equation}
+Their definitions are (3.5) and (4.10); their (4.13) records the
+weak log-majorization theorem of Bhatia, Jain and Lim~\cite{BJL},
+Theorem~1 (first released 9 March 2018). We determine limits to strengthening
+that theorem, rather than reprove it. The later journal article is
+\cite{HKjournal}; the posing locator used here is the specified arXiv version.
+Gan and Huang~\cite{GH}, Theorem~2.4, show that near order implies
+entrywise comparison; their Theorem~3.1 compares the spectral geometric
+and Wasserstein means in near order. The present examples concern instead
+the log-Euclidean mean.
+Their earlier matrix examples in \S2, item~(2), pp.~5--6, concern the metric
+geometric mean versus the Wasserstein mean; the separate algebraic inputs
+below give the log-Euclidean conclusions directly.
+
+Write $g=\sqrt{15}$, $z=\sqrt{265}$, and $u=2^{1/4}$, always taking
+positive roots. Set
+\begin{equation}\label{eq:data}
+ A=\begin{pmatrix}4&0\\0&1\end{pmatrix},\qquad
+ B=\frac1{64}\begin{pmatrix}19&-3g\\-3g&61\end{pmatrix},\qquad
+ K=\frac1{8z}\begin{pmatrix}35&-3g\\-3g&125\end{pmatrix}.
+\end{equation}
+\begin{theorem}\label{thm:main}
+For the matrices in \eqref{eq:data} and weights $(1/2,1/2)$,
+$L=\LE(\omega;A,B)$ and $W=\Om(\omega;A,B)$ satisfy $L\not\preceq W$.
+Both ordered eigenvalues of $L$ are strictly smaller than the corresponding
+ordered eigenvalues of $W$.
+\end{theorem}
+
+\section{Identifying the two means}
+The following elementary minimization criterion also fixes the meaning of
+the Wasserstein barycenter in the example.
+\begin{lemma}\label{lem:dual}
+Suppose $W,A_j,T_j>0$, $T_jWT_j=A_j$, and $\sum_jw_jT_j=\Id$.
+Then $W$ is the unique minimizer defining $\Om(\omega;\boldsymbol A)$.
+\end{lemma}
+\begin{proof}
+Let $F(X,A)=\|A^{1/2}X^{1/2}\|_1$, which equals
+$\tr(X^{1/2}AX^{1/2})^{1/2}$. For every $T>0$,
+\begin{equation}\label{eq:young}
+ 2F(X,A)\leq\tr(TX)+\tr(T^{-1}A).
+\end{equation}
+Indeed choose a unitary $U$ attaining
+$F(X,A)=\operatorname{Re}\tr(UA^{1/2}X^{1/2})$, using the polar
+decomposition. Apply $2\operatorname{Re}\tr(P^*Q)\leq
+\tr(P^*P)+\tr(Q^*Q)$ to
+$P=X^{1/2}T^{1/2}$ and $Q=UA^{1/2}T^{-1/2}$.
+Equality implies $P=Q$, hence $TXT=A$.
+If $TWT=A$, then
+$(W^{1/2}AW^{1/2})^{1/2}=W^{1/2}TW^{1/2}$, so
+$F(W,A)=\tr(TW)=\tr(T^{-1}A)$; thus equality holds at $W$.
+Multiplying \eqref{eq:young} by $w_j$ and summing gives a common lower
+bound for the objective, attained at $W$. At any other minimizer all
+nonnegative gaps vanish, since all weights are positive. Equality for one
+$j$ gives $T_jXT_j=A_j=T_jWT_j$, and invertibility gives $X=W$.
+\end{proof}
+
+For \eqref{eq:data}, $\det B=1/4$, $\det K=1/4$, and their leading
+diagonal entries are positive. Thus $A,B,K>0$. Direct multiplication gives
+$KAK=B$. Put $M=(\Id+K)/2$ and
+\begin{equation}\label{eq:W}
+ W=MAM=\tfrac14(\Id+K)A(\Id+K).
+\end{equation}
+The positive matrices $T_1=M^{-1}$ and $T_2=KM^{-1}$ commute with $K$,
+satisfy $T_1+T_2=2\Id$, and transport $W$ to $A$ and $B$, respectively.
+Lemma~\ref{lem:dual} proves \eqref{eq:W} is the required barycenter.
+
+To compute $L$, use the orthogonal matrix
+$R=\tfrac14\left(\begin{smallmatrix}g&-1\\1&g\end{smallmatrix}\right)$.
+Then $B=R\operatorname{diag}(1/4,1)R^T$ and
+\[
+ \tfrac12(\log A+\log B)=\tfrac{\log 2}{4}H,\qquad
+ H=\tfrac14\begin{pmatrix}1&-g\\-g&-1\end{pmatrix},\qquad H^2=\Id.
+\]
+The eigenvalues of $H$ are $1,-1$. Exponentiation yields
+\begin{equation}\label{eq:L}
+ L=\frac18\begin{pmatrix}
+  5u+3/u&-g(u-1/u)\\-g(u-1/u)&3u+5/u
+ \end{pmatrix},\qquad \det L=1,
+\end{equation}
+with eigenvalues $u,u^{-1}$.
+
+\section{A strict trace obstruction}
+Let $C=L^{-1}\#W$, the unique positive solution of $CLC=W$.
+Set $d=\sqrt{\det W}$, $s=\tr W$, $t=\tr L$, and $r=\tr(LW)$.
+Since $\det L=1$, $\det C=d$. Cayley--Hamilton for $C$, followed by
+multiplication by $L$ and a trace, gives
+\[
+ s+dt=\tr(LC)\tr C.
+\]
+Also $\det(LC)=d$, and Cayley--Hamilton for $LC$ gives
+$\tr(LC)^2=\tr((LC)^2)+2d=r+2d$. Here
+$\tr(LC)>0$, since $LC$ is similar to the positive matrix
+$L^{1/2}CL^{1/2}$. Consequently
+\begin{equation}\label{eq:obstruction}
+ E:=(s+dt)^2-(1+d)^2(r+2d)
+   =(r+2d)\bigl((\tr C)^2-(1+d)^2\bigr).
+\end{equation}
+In fact, the exact two-dimensional criterion is
+\begin{equation}\label{eq:criterion}
+ L\preceq W\quad\Longleftrightarrow\quad d\geq1\ \hbox{ and }\ E\leq0
+ \qquad (\det L=1).
+\end{equation}
+To see this, let $c_1,c_2>0$ be the eigenvalues of $C$.
+The two conditions on the right say $c_1c_2\geq1$ and
+$c_1+c_2\leq1+c_1c_2$, or $(c_1-1)(c_2-1)\geq0$.
+Both eigenvalues are therefore at least one; the only possibility with
+both at most one and product at least one is $c_1=c_2=1$.
+The converse follows immediately from $c_1,c_2\geq1$.
+In particular, if $E>0$, then $\tr C>1+d$, and
+$\det(C-\Id)=1+d-\tr C<0$. In particular $C\not\geq\Id$.
+
+For the explicit matrices, direct multiplication gives
+\begin{align}\label{eq:traces}
+ d&=\frac58+\frac{10}{z},&
+ s&=\frac{25}{16}+\frac{265}{16z},&t&=u+\frac1u,\\
+ r&=\frac{115u}{128}+\frac{325u}{32z}
+                +\frac{85}{128u}+\frac{205}{32uz}.\nonumber
+\end{align}
+For completeness, the sign can be certified entirely by rational arithmetic.
+Define
+\[
+ a=\frac{1189207115002721}{10^{15}},\quad b=a+10^{-15},\quad
+ c=\frac{16278820596099706}{10^{15}},\quad e=c+10^{-15}.
+\]
+Integer powering checks $0<a$, $a^4<2<b^4$, $0<c$, and $c^2<265<e^2$.
+Thus $a<u<b$ and $c<z<e$. Put
+\begin{align*}
+ d_-&=5/8+10/e,& d_+&=5/8+10/c,\\
+ s_-&=25/16+265/(16e),&s_+&=25/16+265/(16c),\\
+ t_-&=a+1/b,&t_+&=b+1/a,\\
+ r_-&=115a/128+325a/(32e)+85/(128b)+205/(32be),\\
+ r_+&=115b/128+325b/(32c)+85/(128a)+205/(32ac).
+\end{align*}
+All factors are positive. Substitution into \eqref{eq:obstruction} bounds
+$E$ below by $(s_-+d_-t_-)^2-(1+d_+)^2(r_++2d_+)$ and above by
+$(s_++d_+t_+)^2-(1+d_-)^2(r_-+2d_-)$. Exact fraction comparison gives
+\begin{equation}\label{eq:interval}
+ \frac3{2500}<\frac{1205118538}{10^{12}}<E<
+ \frac{1205118539}{10^{12}}.
+\end{equation}
+The script \texttt{verify.py} checks each rational comparison and all matrix
+identities in \eqref{eq:traces}. Thus $E>0$, proving the failure in
+Theorem~\ref{thm:main}.
+
+The eigenvalue assertion follows from two more rational bounds using the same
+intervals:
+\[
+ s_->2b,\qquad s_->2/a,\qquad b^{-2}-s_+/a+d_-^2>0.
+\]
+The first gives $\lambda_1(W)\geq s/2>u$. For $x=1/u$ the last bound gives
+$x^2-sx+d^2>0$, and the second gives $x<s/2$. Hence $x$ lies below the
+smaller root of the characteristic polynomial of $W$:
+$\lambda_2(W)>1/u=\lambda_2(L)$.
+
+\section{The entrywise companion also fails}
+Write $X\leq_\lambda Y$ when every ordered eigenvalue of $X$ is at most
+the corresponding ordered eigenvalue of $Y$. The paragraph preceding the
+final display in \cite{HK}, \S6, p.~17, raises entrywise comparison as a
+second possible strengthening. The following answers that possibility
+negatively as well.
+\begin{theorem}\label{thm:entrywise}
+For weights $(3/4,1/4)$ and
+\[
+ A_*=\begin{pmatrix}256&0\\0&1\end{pmatrix},\qquad
+ B_*=\frac14\begin{pmatrix}13&3\sqrt3\\3\sqrt3&7\end{pmatrix},
+\]
+put $L_*=\LE(\omega;A_*,B_*)$ and $W_*=\Om(\omega;A_*,B_*)$.
+Then $\lambda_2(W_*)<107/100<\lambda_2(L_*)$.
+Consequently $L_*\not\leq_\lambda W_*$ and $L_*\not\preceq W_*$.
+\end{theorem}
+\begin{proof}
+Let $P=\operatorname{diag}(1,0)$ and
+$Q=\frac14\left(\begin{smallmatrix}3&\sqrt3\\\sqrt3&1\end{smallmatrix}\right)$.
+Since $Q^2=Q$, $\log A_*=8(\log2)P$ and $\log B_*=2(\log2)Q$.
+The eigenvalues of $6P+Q/2$ are $(13\pm\sqrt{157})/4$, giving
+\[
+ \lambda_2(L_*)=2^{(13-\sqrt{157})/4}>2^{1/10}>107/100.
+\]
+Here $157<(63/5)^2$ proves the first strict inequality, and
+$(107/100)^{10}<2$ proves the second.
+
+Set $h=\sqrt{399}$ and
+\[
+ K_*=\frac1{4h}\begin{pmatrix}9&2\sqrt3\\2\sqrt3&90\end{pmatrix},
+ \qquad M_*=(3I+K_*)/4.
+\]
+The positive matrix $K_*$ has determinant $1/8$ and satisfies
+$K_*A_*K_*=B_*$. Taking $T_1=M_*^{-1}$ and $T_2=K_*M_*^{-1}$
+in Lemma~\ref{lem:dual} gives $W_*=M_*A_*M_*$.
+Direct multiplication yields
+\[
+ s_*:=\tr W_*=\frac{1159}{8}+\frac{3591}{16h},\qquad
+ d_*:=\sqrt{\det W_*}=\frac{73}{8}+\frac{297}{4h}.
+\]
+For $q=107/100$, $a_*=1997/100$, and $b_*=999/50$, integer
+comparison gives $a_*^2<399<b_*^2$. Therefore
+\[
+ q^2-s_*q+d_*^2
+ <q^2-q\left(\frac{1159}{8}+\frac{3591}{16b_*}\right)
+       +\left(\frac{73}{8}+\frac{297}{4a_*}\right)^2
+ <-\frac9{10}<0.
+\]
+Thus $q$ is strictly between the eigenvalues of $W_*$, proving the
+claimed strict comparison. Finally, near order implies entrywise
+comparison: if $C=X^{-1}\#Y\geq I$, then $Y=CXC$ has the same
+eigenvalues as $X^{1/2}C^2X^{1/2}\geq X$; apply the min--max principle.
+\end{proof}
+
+\section{Scope and companion statements}
+\begin{corollary}\label{cor:scope}
+For commuting positive definite inputs, $\LE\leq\Om$ in Loewner order
+and in near order; equality holds precisely when all inputs coincide.
+Counterexamples exist for every matrix size $m\geq2$ and every number of
+inputs $n\geq2$, with positive weights, both for near order and for
+entrywise comparison.
+\end{corollary}
+\begin{proof}
+For commuting inputs, simultaneous unitary diagonalization reduces the
+formulas to their scalar coordinates $a_{jk}>0$. Define
+$v_k=\sum_jw_j\sqrt{a_{jk}}$ and $W=\operatorname{diag}(v_k^2)$.
+The diagonal matrices $T_j=\operatorname{diag}(\sqrt{a_{jk}}/v_k)$ satisfy
+Lemma~\ref{lem:dual}, so this is the barycenter. Concavity of the scalar
+logarithm gives $\prod_ja_{jk}^{w_j}\leq v_k^2$ for each $k$.
+For commuting matrices Loewner order and near order coincide, because
+$X^{-1}\#Y$ is diagonal with entries $\sqrt{y_k/x_k}$.
+Strict concavity of $\log$ shows that equality in each scalar inequality
+holds exactly when all $a_{jk}$ for that coordinate are identical;
+all weights are positive. This proves the equality characterization.
+The scalar formulas are also recorded in \cite{BJL}, (18) and (22).
+
+For $m>2$, replace \eqref{eq:data} by $A\oplus\Id_{m-2}$ and
+$B\oplus\Id_{m-2}$. Their log-Euclidean mean is $L\oplus\Id_{m-2}$;
+the transports above, extended by identity blocks, prove that their
+barycenter is $W\oplus\Id_{m-2}$. The geometric mean respects direct
+sums, so the failed $2\times2$ block persists. For $n>2$, repeat the first
+input $n-1$ times with weights $1/(2(n-1))$, retaining the second input
+with weight $1/2$. Both objectives and logarithmic sums remain unchanged.
+The same block argument applies to Theorem~\ref{thm:entrywise}; the
+min--max principle preserves entrywise spectral domination under direct
+sum with a common block, and also preserves its failure for these matrices
+because $\lambda_2(W_*)<107/100<\lambda_2(L_*)$ and all added eigenvalues
+are $1$. Split the weight $3/4$ among repeated copies of $A_*$ for $n>2$.
+\end{proof}
+
+\begin{corollary}\label{cor:reverse}
+Strict entrywise spectral domination does not imply near order, and
+weak log-majorization does not imply entrywise domination.
+For the inputs of Theorem~\ref{thm:entrywise}, the quasi-arithmetic mean
+of order $1/2$ is also not entrywise dominated by the Wasserstein mean.
+For commuting $X,Y$, near order is equivalent to coordinatewise Loewner
+order in a common eigenbasis; sorted spectra alone are insufficient.
+\end{corollary}
+\begin{proof}
+The first claim is Theorem~\ref{thm:main}; the second follows from
+Theorem~\ref{thm:entrywise} and \cite{BJL}, Theorem~1.
+Writing $Q_{1/2}(\omega;\boldsymbol A)=(\sum_jw_jA_j^{1/2})^2$,
+equation~(54) of \cite{BJL} gives $L_*\leq_\lambda
+Q_{1/2}(\omega;A_*,B_*)$; its smallest eigenvalue is therefore larger
+than $\lambda_2(W_*)$ by Theorem~\ref{thm:entrywise}.
+The common-eigenbasis equivalence follows from the diagonal formula above.
+For example, $X=\operatorname{diag}(2,1)$ and
+$Y=\operatorname{diag}(1,2)$ commute and have identical sorted spectra,
+but $X^{-1}\#Y=\operatorname{diag}(1/\sqrt2,\sqrt2)\not\geq I$.
+This distinguishes the near-to-Loewner converse in \cite{HK}, Remark~3.8(2),
+from a converse based only on sorted eigenvalues.
+\end{proof}
+
+\noindent\textbf{Coverage of the posing source.}
+\begin{center}\small
+\begin{tabular}{@{}p{.37\linewidth}p{.56\linewidth}@{}}
+\toprule
+Source item in \cite{HK}&Coverage\\\midrule
+\S6, p.~17, final unnumbered ``open question''&Answered: no, by
+Theorem~\ref{thm:main}; explicit positive definite witness.\\
+\S6, p.~17, suggested entrywise strengthening&Answered: no, by
+Theorem~\ref{thm:entrywise}; weak log-majorization remains valid.\\
+(4.13), weak log-majorization&Prior proof cited: Bhatia--Jain--Lim
+(2018), Theorem~1; not reproved here.\\
+Remark 3.8(2), reverse implications&Partial answer:
+Corollary~\ref{cor:reverse} separates the two spectral converses;
+full classification not covered.\\
+(6.21), near-order arithmetic--LE--harmonic bounds&Prior proof cited:
+\cite{HK}, Theorem~4.4 and \S6, p.~15.\\
+Theorem 6.1 and Corollary 6.2, Lie--Trotter assertions&Prior proofs
+cited: \cite{HK}, pp.~16--17; no extension here.\\
+\cite{BJL}, Conjecture 1, $Q_{1/2}$ versus $\Om$&Not covered:
+a norm/weak-majorization question. The stronger entrywise reading is
+not posed there; its obstruction is proved in Corollary~\ref{cor:reverse}.\\
+Commuting equality, trace criterion and dimension/input extensions&
+Not posed; proved in \eqref{eq:criterion} and Corollary~\ref{cor:scope}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{Verification coverage.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean}{pinned Lean source}~\cite{Lean}, declaration
+\texttt{D5.S3.Quantum.Matrix.}\allowbreak\texttt{HwangKimNearOrderRefutation.result}, states
+the negation of the universal assertion \eqref{eq:question}, with positive
+weights summing to one and positive definite complex matrix inputs.
+Its proof specializes to the real $2\times2$ equal-weight witness above.
+The declarations \texttt{logEuclidean\_witness},
+\texttt{wasserstein\_witness}, \texttt{trace\_obstruction}, and
+\texttt{witness\_trace\_test} respectively establish the two mean formulas,
+the trace implication, and the lower bound $E>3/2500$ for that witness.
+The included finite checker verifies the displayed algebraic identities
+and rational bounds for both witnesses. Lemma~\ref{lem:dual}, the exact
+trace criterion, Theorem~\ref{thm:entrywise}, and the corollaries have
+the written proofs above; the latter statements are separate from
+the pinned declaration's scope.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{HK} J.~Hwang and S.~Kim, \emph{Near-order relation of power means},
+arXiv:2407.07438v1 (10 July 2024), especially (3.5), (4.10), (4.13),
+Remark 3.8(2), and \S6, p.~17.
+\href{https://arxiv.org/abs/2407.07438v1}{arXiv:2407.07438v1}.
+\bibitem{HKjournal} J.~Hwang and S.~Kim, \emph{Near-order relation of power means},
+Positivity \textbf{29}, article 3 (2025), published online 14 November 2024.
+\href{https://doi.org/10.1007/s11117-024-01099-4}{doi:10.1007/s11117-024-01099-4}.
+\bibitem{BJL} R.~Bhatia, T.~Jain and Y.~Lim,
+\emph{Inequalities for the Wasserstein mean of positive definite matrices},
+arXiv:1803.03357v1 (9 March 2018), Theorem~1 and (18), (22);
+Linear Algebra Appl. \textbf{576} (2019), 108--123.
+\href{https://arxiv.org/abs/1803.03357v1}{arXiv:1803.03357v1}.
+\bibitem{GH} L.~Gan and H.~Huang, \emph{Order relations of the Wasserstein mean
+and the spectral geometric mean}, arXiv:2312.15394v2 (5 May 2024),
+Theorems 2.4 and 3.1.
+\href{https://arxiv.org/abs/2312.15394v2}{arXiv:2312.15394v2}.
+\bibitem{Lean} \emph{HwangKimNearOrderRefutation.lean}, declaration
+\texttt{result}, revision \texttt{6974dba01daa1a25cc74b87a86c191e95fe2c681}.
+\href{https://github.com/the-omega-institute/trureturing/blob/6974dba01daa1a25cc74b87a86c191e95fe2c681/D5/S3/Quantum/Matrix/HwangKimNearOrderRefutation.lean}{Pinned Lean file}.
+\end{thebibliography}
+\end{document}
